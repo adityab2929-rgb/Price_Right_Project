@@ -1,0 +1,47 @@
+[
+  {
+    "deal": {
+      "product_description": "The Samsung Galaxy Watch Ultra is a premium 47mm LTE Titanium smartwatch designed for both style and functionality. It features a circular display made with durable materials suitable for outdoor activities, providing GPS tracking, health monitoring, and custom apps for various needs. The robust design integrates a range of smart features including notifications, music control, and heart rate tracking, making it an ideal companion for fitness enthusiasts and tech-savvy users alike.",
+      "price": 350.0,
+      "url": "https://www.dealnews.com/Samsung-Galaxy-Watch-Ultra-47-mm-LTE-Titanium-Smartwatch-up-to-350-off-w-Trade-in-free-shipping/21663266.html?iref=rss-c142"
+    },
+    "estimate": 773.8138460593241,
+    "discount": 423.8138460593241
+  },
+  {
+    "deal": {
+      "product_description": "The Refurbished Unlocked Apple iPhone 14 Pro Max offers an impressive 256GB storage and a huge display, perfect for both media consumption and productivity. Enjoy advanced camera technology for stunning photos. This model is designed to provide a seamless user experience with 5G capabilities for faster downloads and streaming. Refurbished to high standards, it comes in various colors and can support all the latest apps from the App Store, accommodating any Apple enthusiast's needs.",
+      "price": 705.0,
+      "url": "https://www.dealnews.com/products/Apple/Unlocked-Apple-iPhone-14-Pro-Max-256-GB-Smartphone/462808.html?iref=rss-c142"
+    },
+    "estimate": 930.8824204895075,
+    "discount": 225.88242048950747
+  },
+  {
+    "deal": {
+      "product_description": "TCL P2A Pro 27\" 27P2A Pro is a QHD (2560\u00d71440) gaming monitor with a Mini\u2011LED backlight and local dimming, a very high 320Hz refresh rate and 1ms gray\u2011to\u2011gray response time for competitive gaming, HDR600 peak brightness, and AMD FreeSync Premium support. It includes two HDMI ports and one DisplayPort, an adjustable stand with VESA compatibility, and is aimed at gamers who want high frame\u2011rate performance and strong HDR capability on a 27\u2011inch panel.",
+      "price": 219.0,
+      "url": "https://www.dealnews.com/TCL-P2-A-Pro-27-P2-A-Pro-27-QHD-HDR-Gaming-Monitor-for-219-free-shipping/22450342.html?iref=rss-c39"
+    },
+    "estimate": 525.267439453125,
+    "discount": 306.267439453125
+  },
+  {
+    "deal": {
+      "product_description": "Audio\u2011Technica AT\u2011LP60XBT is a fully automatic belt\u2011drive turntable that plays 33\u20111/3 and 45 RPM records and returns the tonearm at the end of a side. It supports Bluetooth wireless streaming with high\u2011fidelity aptX codec, and also offers dual RCA outputs for wired connections to receivers or powered speakers, making it a versatile option for vinyl beginners and casual listeners.",
+      "price": 139.0,
+      "url": "https://www.dealnews.com/products/Audio-Technica/Audio-Technica-AT-LP60-XBT-Fully-Automatic-Belt-Drive-Bluetooth-Turntable/566539.html?iref=rss-c142"
+    },
+    "estimate": 244.37520617675784,
+    "discount": 105.37520617675784
+  },
+  {
+    "deal": {
+      "product_description": "HP OmniBook 3 14-hz0288nr is a lightweight 14\" laptop featuring a 1920x1200 OLED display, Qualcomm Snapdragon X X1-26-100 processor, 16GB of RAM, and a 256GB SSD. It runs Windows 11 Home with Copilot+ PC features, weighs about 3.13 lbs, and offers long battery life rated up to roughly 41 hours and 45 minutes of video playback. Connectivity includes multiple USB ports and HDMI plus Wi\u2011Fi 6E.",
+      "price": 459.0,
+      "url": "https://www.dealnews.com/HP-Omni-Book-3-14-hz0288-nr-Snapdragon-X-14-Laptop-for-459-free-shipping/22450517.html?iref=rss-c39"
+    },
+    "estimate": 682.0227600097656,
+    "discount": 223.02276000976565
+  }
+]
